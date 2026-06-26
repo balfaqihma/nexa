@@ -1,0 +1,40 @@
+/* Generic UI Studio helpers */
+
+.nexa-ui-enabled {
+    a,
+    .text-primary,
+    .breadcrumb-item a,
+    .o_form_uri {
+        color: var(--nexa-link) !important;
+    }
+
+    .o_field_widget.o_field_many2many_tags .badge,
+    .badge.rounded-pill {
+        background: var(--nexa-secondary) !important;
+        color: #ffffff !important;
+    }
+
+    .dropdown-item.active,
+    .dropdown-item:active,
+    .list-group-item.active,
+    .o_selected_row td,
+    .table-active,
+    .badge.bg-primary,
+    .bg-primary {
+        background: var(--nexa-primary) !important;
+        border-color: var(--nexa-primary) !important;
+        color: #ffffff !important;
+    }
+}
+
+html.nexa-density-compact {
+    --nexa-control-height: 30px;
+}
+
+html.nexa-density-comfortable {
+    --nexa-control-height: 36px;
+}
+
+html.nexa-density-spacious {
+    --nexa-control-height: 42px;
+}

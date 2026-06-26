@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo noupdate="1">
+    <record id="nexa_ui_theme_default" model="nexa.ui.theme">
+        <field name="name">Nexa Default</field>
+        <field name="code">nexa_default</field>
+        <field name="active">True</field>
+        <field name="is_system">True</field>
+        <field name="mode">light</field>
+        <field name="density">comfortable</field>
+        <field name="token_primary">#5B3EFF</field>
+        <field name="token_secondary">#00B894</field>
+        <field name="token_navbar_bg">#1F2937</field>
+        <field name="token_sidebar_bg">#111827</field>
+        <field name="token_sidebar_hover_bg">#1E293B</field>
+        <field name="token_text">#F9FAFB</field>
+        <field name="token_text_muted">#CBD5E1</field>
+        <field name="token_link">#60A5FA</field>
+        <field name="token_border">#D9E1EC</field>
+        <field name="token_content_bg">#F8FAFC</field>
+        <field name="token_card_bg">#FFFFFF</field>
+        <field name="token_success">#16A34A</field>
+        <field name="token_warning">#D97706</field>
+        <field name="token_danger">#DC2626</field>
+        <field name="token_info">#2563EB</field>
+        <field name="token_button_hover">#4C2EDB</field>
+        <field name="radius_sm">8</field>
+        <field name="radius_md">12</field>
+        <field name="radius_lg">16</field>
+        <field name="shadow_sm">0 2px 8px rgba(15, 23, 42, 0.06)</field>
+        <field name="shadow_md">0 8px 22px rgba(15, 23, 42, 0.12)</field>
+        <field name="shadow_lg">0 12px 28px rgba(15, 23, 42, 0.16)</field>
+    </record>
+
+    <record id="nexa_ui_theme_graphite" model="nexa.ui.theme">
+        <field name="name">Graphite Pro</field>
+        <field name="code">graphite_pro</field>
+        <field name="active">True</field>
+        <field name="is_system">True</field>
+        <field name="mode">light</field>
+        <field name="density">comfortable</field>
+        <field name="token_primary">#6366F1</field>
+        <field name="token_secondary">#8B5CF6</field>
+        <field name="token_navbar_bg">#111827</field>
+        <field name="token_sidebar_bg">#1F2937</field>
+        <field name="token_sidebar_hover_bg">#374151</field>
+        <field name="token_text">#F9FAFB</field>
+        <field name="token_text_muted">#D1D5DB</field>
+        <field name="token_link">#818CF8</field>
+        <field name="token_border">#D9E1EC</field>
+        <field name="token_content_bg">#F3F4F6</field>
+        <field name="token_card_bg">#FFFFFF</field>
+        <field name="token_success">#16A34A</field>
+        <field name="token_warning">#D97706</field>
+        <field name="token_danger">#DC2626</field>
+        <field name="token_info">#2563EB</field>
+        <field name="token_button_hover">#4F46E5</field>
+        <field name="radius_sm">8</field>
+        <field name="radius_md">12</field>
+        <field name="radius_lg">16</field>
+        <field name="shadow_sm">0 2px 8px rgba(15, 23, 42, 0.06)</field>
+        <field name="shadow_md">0 8px 22px rgba(15, 23, 42, 0.12)</field>
+        <field name="shadow_lg">0 12px 28px rgba(15, 23, 42, 0.16)</field>
+    </record>
+
+    <record id="nexa_ui_theme_ocean" model="nexa.ui.theme">
+        <field name="name">Ocean Blue</field>
+        <field name="code">ocean_blue</field>
+        <field name="active">True</field>
+        <field name="is_system">True</field>
+        <field name="mode">light</field>
+        <field name="density">comfortable</field>
+        <field name="token_primary">#0EA5E9</field>
+        <field name="token_secondary">#06B6D4</field>
+        <field name="token_navbar_bg">#0F172A</field>
+        <field name="token_sidebar_bg">#082F49</field>
+        <field name="token_sidebar_hover_bg">#0C4A6E</field>
+        <field name="token_text">#F0F9FF</field>
+        <field name="token_text_muted">#BAE6FD</field>
+        <field name="token_link">#38BDF8</field>
+        <field name="token_border">#D9E1EC</field>
+        <field name="token_content_bg">#F0F9FF</field>
+        <field name="token_card_bg">#FFFFFF</field>
+        <field name="token_success">#16A34A</field>
+        <field name="token_warning">#D97706</field>
+        <field name="token_danger">#DC2626</field>
+        <field name="token_info">#2563EB</field>
+        <field name="token_button_hover">#0284C7</field>
+        <field name="radius_sm">8</field>
+        <field name="radius_md">12</field>
+        <field name="radius_lg">16</field>
+        <field name="shadow_sm">0 2px 8px rgba(15, 23, 42, 0.06)</field>
+        <field name="shadow_md">0 8px 22px rgba(15, 23, 42, 0.12)</field>
+        <field name="shadow_lg">0 12px 28px rgba(15, 23, 42, 0.16)</field>
+    </record>
+
+    <record id="nexa_ui_theme_nordic" model="nexa.ui.theme">
+        <field name="name">Nordic Frost</field>
+        <field name="code">nordic_frost</field>
+        <field name="active">True</field>
+        <field name="is_system">True</field>
+        <field name="mode">light</field>
+        <field name="density">comfortable</field>
+        <field name="token_primary">#3B82F6</field>
+        <field name="token_secondary">#14B8A6</field>
+        <field name="token_navbar_bg">#EAF2F7</field>
+        <field name="token_sidebar_bg">#DCEAF3</field>
+        <field name="token_sidebar_hover_bg">#C7DCEB</field>
+        <field name="token_text">#0F172A</field>
+        <field name="token_text_muted">#475569</field>
+        <field name="token_link">#2563EB</field>
+        <field name="token_border">#CBD5E1</field>
+        <field name="token_content_bg">#F8FAFC</field>
+        <field name="token_card_bg">#FFFFFF</field>
+        <field name="token_success">#16A34A</field>
+        <field name="token_warning">#D97706</field>
+        <field name="token_danger">#DC2626</field>
+        <field name="token_info">#2563EB</field>
+        <field name="token_button_hover">#1D4ED8</field>
+        <field name="radius_sm">8</field>
+        <field name="radius_md">12</field>
+        <field name="radius_lg">16</field>
+        <field name="shadow_sm">0 2px 8px rgba(15, 23, 42, 0.06)</field>
+        <field name="shadow_md">0 8px 22px rgba(15, 23, 42, 0.12)</field>
+        <field name="shadow_lg">0 12px 28px rgba(15, 23, 42, 0.16)</field>
+    </record>
+</odoo>

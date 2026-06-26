@@ -1,0 +1,73 @@
+/* Search / facets / selected checkmarks */
+
+.nexa-ui-enabled {
+    .o_control_panel .o_searchview,
+    .o_cp_searchview {
+        background: #ffffff !important;
+        border: 1px solid var(--nexa-primary) !important;
+        border-radius: var(--nexa-radius-md) !important;
+        box-shadow: none !important;
+    }
+
+    .o_control_panel .o_searchview .o_searchview_input,
+    .o_control_panel .o_searchview input,
+    .o_control_panel .o_searchview .o_searchview_icon,
+    .o_control_panel .o_searchview .dropdown-toggle,
+    .o_control_panel .o_searchview .btn,
+    .o_cp_searchview .o_searchview_input,
+    .o_cp_searchview input,
+    .o_cp_searchview .o_searchview_icon,
+    .o_cp_searchview .dropdown-toggle,
+    .o_cp_searchview .btn {
+        background: transparent !important;
+        color: #334155 !important;
+        border-color: transparent !important;
+        box-shadow: none !important;
+    }
+
+    .o_control_panel .o_searchview input::placeholder,
+    .o_cp_searchview input::placeholder {
+        color: #94a3b8 !important;
+    }
+
+    .o_control_panel .o_searchview:focus-within,
+    .o_cp_searchview:focus-within {
+        border-color: var(--nexa-button-hover) !important;
+        box-shadow: 0 0 0 0.15rem color-mix(in srgb, var(--nexa-primary) 12%, transparent) !important;
+    }
+
+    .o_control_panel .o_searchview .o_searchview_facet,
+    .o_cp_searchview .o_searchview_facet {
+        background: color-mix(in srgb, var(--nexa-primary) 10%, white) !important;
+        border: 1px solid color-mix(in srgb, var(--nexa-primary) 22%, white) !important;
+        border-radius: var(--nexa-radius-sm) !important;
+        color: var(--nexa-primary) !important;
+    }
+
+    .o_control_panel .o_searchview .o_searchview_facet *,
+    .o_cp_searchview .o_searchview_facet * {
+        color: var(--nexa-primary) !important;
+    }
+
+    .bg-action,
+    .text-bg-action,
+    .o_searchview_facet_label,
+    .o_searchview_facet_label.text-bg-action {
+        --background-color: color-mix(in srgb, var(--nexa-primary) 16%, white) !important;
+        background-color: var(--background-color) !important;
+        color: var(--nexa-primary) !important;
+    }
+
+    .o_searchview_facet_label *,
+    .text-bg-action *,
+    .bg-action * {
+        color: var(--nexa-primary) !important;
+    }
+
+    :not(.dropstart) > .dropdown-item.active:not(.dropdown-item_active_noarrow):before,
+    :not(.dropstart) > .dropdown-item.selected:not(.dropdown-item_active_noarrow):before,
+    .o-dropdown--menu .dropdown-item.active:not(.dropdown-item_active_noarrow):before,
+    .o-dropdown--menu .dropdown-item.selected:not(.dropdown-item_active_noarrow):before {
+        color: var(--nexa-primary) !important;
+    }
+}

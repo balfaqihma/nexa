@@ -1,0 +1,68 @@
+/* Mail / activity / messaging systray */
+
+.nexa-ui-enabled {
+    .o-dropdown--menu.o-mail-DiscussSystray,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-ActivityMenu,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-MessagingMenu,
+    .o-dropdown--menu.o-mail-DiscussSystray [name="activityGroups"] {
+        background: #ffffff !important;
+        color: #334155 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-ActivityGroup,
+    .o-dropdown--menu.o-mail-DiscussSystray .list-group-item,
+    .o-dropdown--menu.o-mail-DiscussSystray .list-group-item-action,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem.list-group-item,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem.bg-view {
+        background: #ffffff !important;
+        color: #334155 !important;
+        border-color: #e5e7eb !important;
+        opacity: 1 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray *,
+    .o-dropdown--menu.o-mail-DiscussSystray .opacity-75,
+    .o-dropdown--menu.o-mail-DiscussSystray .opacity-25 {
+        opacity: 1 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray [name="activityTitle"],
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem-name,
+    .o-dropdown--menu.o-mail-DiscussSystray .fw-bold {
+        color: #0f172a !important;
+        font-weight: 600 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .btn.btn-link,
+    .o-dropdown--menu.o-mail-DiscussSystray .btn-link,
+    .o-dropdown--menu.o-mail-DiscussSystray a {
+        color: var(--nexa-primary) !important;
+        text-decoration: none !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .text-muted,
+    .o-dropdown--menu.o-mail-DiscussSystray small.text-muted,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem-date {
+        color: #64748b !important;
+        opacity: 1 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem-text,
+    .o-dropdown--menu.o-mail-DiscussSystray .text-truncate {
+        color: #475569 !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .badge {
+        background: color-mix(in srgb, var(--nexa-primary) 12%, white) !important;
+        color: var(--nexa-primary) !important;
+        border: 1px solid color-mix(in srgb, var(--nexa-primary) 22%, white) !important;
+    }
+
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-ActivityGroup:hover,
+    .o-dropdown--menu.o-mail-DiscussSystray .list-group-item:hover,
+    .o-dropdown--menu.o-mail-DiscussSystray .list-group-item-action:hover,
+    .o-dropdown--menu.o-mail-DiscussSystray .o-mail-NotificationItem:hover {
+        background: #f8fafc !important;
+    }
+}

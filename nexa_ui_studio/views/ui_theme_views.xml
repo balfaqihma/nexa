@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_nexa_ui_theme_search" model="ir.ui.view">
+        <field name="name">nexa.ui.theme.search</field>
+        <field name="model">nexa.ui.theme</field>
+        <field name="arch" type="xml">
+            <search>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="category"/>
+                <field name="mode"/>
+                <field name="version_display"/>
+                <filter string="Active" name="filter_active" domain="[('active', '=', True)]"/>
+                <filter string="System" name="filter_system" domain="[('is_system', '=', True)]"/>
+                <filter string="Custom" name="filter_custom" domain="[('is_system', '=', False)]"/>
+                <group expand="0" string="Group By">
+                    <filter string="Category" name="group_category" context="{'group_by': 'category'}"/>
+                    <filter string="Mode" name="group_mode" context="{'group_by': 'mode'}"/>
+                    <filter string="Density" name="group_density" context="{'group_by': 'density'}"/>
+                </group>
+            </search>
+        </field>
+    </record>
+
+    <record id="view_nexa_ui_theme_tree" model="ir.ui.view">
+        <field name="name">nexa.ui.theme.tree</field>
+        <field name="model">nexa.ui.theme</field>
+        <field name="arch" type="xml">
+            <tree>
+                <field name="name"/>
+                <field name="code"/>
+                <field name="version_display"/>
+                <field name="category"/>
+                <field name="mode"/>
+                <field name="density"/>
+                <field name="contrast_status"/>
+                <field name="company_count"/>
+                <field name="active"/>
+                <field name="is_system"/>
+            </tree>
+        </field>
+    </record>
+
+    <record id="view_nexa_ui_theme_kanban" model="ir.ui.view">
+        <field name="name">nexa.ui.theme.kanban</field>
+        <field name="model">nexa.ui.theme</field>
+        <field name="arch" type="xml">
+            <kanban class="o_kanban_small_column">
+                <field name="name"/>
+                <field name="code"/>
+                <field name="version_display"/>
+                <field name="category"/>
+                <field name="mode"/>
+                <field name="density"/>
+                <field name="company_count"/>
+                <field name="contrast_status"/>
+                <field name="quality_recommendation"/>
+                <field name="is_global_default"/>
+                <field name="is_current_company_theme"/>
+                <field name="token_primary"/>
+                <field name="token_secondary"/>
+                <field name="token_navbar_bg"/>
+                <field name="token_sidebar_bg"/>
+                <field name="token_card_bg"/>
+                <templates>
+                    <t t-name="kanban-box">
+                        <div class="oe_kanban_global_click o_kanban_record">
+                            <div class="p-3">
+                                <div class="d-flex justify-content-between align-items-start mb-2">
+                                    <div>
+                                        <strong><field name="name"/></strong>
+                                        <div class="text-muted small">
+                                            <field name="code"/> · v<field name="version_display"/>
+                                        </div>
+                                    </div>
+                                    <div class="text-end">
+                                        <div><field name="mode"/></div>
+                                        <div class="small text-muted"><field name="density"/></div>
+                                    </div>
+                                </div>
+
+                                <div class="d-flex gap-2 flex-wrap mb-2">
+                                    <span class="nexa_theme_chip">
+                                        <field name="category"/>
+                                    </span>
+                                    <span class="nexa_theme_chip">
+                                        Contrast: <field name="contrast_status"/>
+                                    </span>
+                                    <t t-if="record.is_global_default.raw_value">
+                                        <span class="nexa_theme_chip is-global">Global Default</span>
+                                    </t>
+                                    <t t-if="record.is_current_company_theme.raw_value">
+                                        <span class="nexa_theme_chip is-current">Current Company</span>
+                                    </t>
+                                </div>
+
+                                <div class="mb-2 small text-muted">
+                                    <field name="quality_recommendation"/>
+                                </div>
+
+                                <div class="mb-3">
+                                    <div class="nexa_theme_palette">
+                                        <span class="nexa_theme_swatch" t-att-style="'background:' + record.token_primary.raw_value"/>
+                                        <span class="nexa_theme_swatch" t-att-style="'background:' + record.token_secondary.raw_value"/>
+                                        <span class="nexa_theme_swatch" t-att-style="'background:' + record.token_navbar_bg.raw_value"/>
+                                        <span class="nexa_theme_swatch" t-att-style="'background:' + record.token_sidebar_bg.raw_value"/>
+                                        <span class="nexa_theme_swatch" t-att-style="'background:' + record.token_card_bg.raw_value"/>
+                                    </div>
+                                </div>
+
+                                <div class="mb-2 small text-muted">
+                                    Companies: <field name="company_count"/>
+                                </div>
+
+                                <div class="nexa_theme_actions">
+                                    <button type="object" name="action_apply_to_current_company" class="btn btn-primary btn-sm">
+                                        Apply
+                                    </button>
+                                    <button type="object" name="action_quick_variant" class="btn btn-secondary btn-sm">
+                                        Variant
+                                    </button>
+                                    <button type="object" name="action_export_theme" class="btn btn-light btn-sm">
+                                        Export
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </t>
+                </templates>
+            </kanban>
+        </field>
+    </record>
+
+    <record id="view_nexa_ui_theme_form" model="ir.ui.view">
+        <field name="name">nexa.ui.theme.form</field>
+        <field name="model">nexa.ui.theme</field>
+        <field name="arch" type="xml">
+            <form string="UI Theme">
+                <header>
+                    <button name="action_apply_to_current_company"
+                            string="Apply to Current Company"
+                            type="object"
+                            class="btn btn-primary"/>
+                    <button name="action_set_as_global_default"
+                            string="Set as Global Default"
+                            type="object"
+                            class="btn btn-secondary"/>
+                    <button name="action_quick_variant"
+                            string="Quick Variant"
+                            type="object"
+                            class="btn btn-secondary"/>
+                    <button name="action_bump_patch_version"
+                            string="Bump Patch"
+                            type="object"
+                            class="btn btn-light"/>
+                    <button name="action_duplicate_theme"
+                            string="Duplicate"
+                            type="object"
+                            class="btn btn-light"/>
+                    <button name="action_reset_from_source_theme"
+                            string="Reset from Source"
+                            type="object"
+                            class="btn btn-light"
+                            invisible="not source_theme_id"/>
+                    <button name="action_export_theme"
+                            string="Export JSON"
+                            type="object"
+                            class="btn btn-light"/>
+                </header>
+
+                <sheet>
+                    <div class="oe_title">
+                        <h1>
+                            <field name="name" placeholder="Theme Name"/>
+                        </h1>
+                    </div>
+
+                    <group>
+                        <group>
+                            <field name="code"/>
+                            <field name="category"/>
+                            <field name="active"/>
+                            <field name="is_system"/>
+                        </group>
+                        <group>
+                            <field name="mode"/>
+                            <field name="density"/>
+                            <field name="source_theme_id" readonly="1"/>
+                            <field name="company_count" readonly="1"/>
+                        </group>
+                    </group>
+
+                    <group>
+                        <group>
+                            <field name="is_global_default" readonly="1"/>
+                            <field name="is_current_company_theme" readonly="1"/>
+                        </group>
+                        <group>
+                            <field name="version_display" readonly="1"/>
+                            <field name="schema_version"/>
+                        </group>
+                    </group>
+
+                    <notebook>
+                        <page string="Preview">
+                            <field name="preview_html" widget="html" readonly="1" nolabel="1"/>
+                        </page>
+
+                        <page string="Core Colors">
+                            <group>
+                                <group>
+                                    <field name="token_primary" class="nexa_color_field" placeholder="#5B3EFF"/>
+                                    <field name="token_secondary" class="nexa_color_field" placeholder="#00B894"/>
+                                    <field name="token_button_hover" class="nexa_color_field" placeholder="#4C2EDB"/>
+                                    <field name="token_link" class="nexa_color_field" placeholder="#60A5FA"/>
+                                </group>
+                                <group>
+                                    <field name="token_navbar_bg" class="nexa_color_field" placeholder="#1F2937"/>
+                                    <field name="token_sidebar_bg" class="nexa_color_field" placeholder="#111827"/>
+                                    <field name="token_sidebar_hover_bg" class="nexa_color_field" placeholder="#1E293B"/>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Surfaces">
+                            <group>
+                                <group>
+                                    <field name="token_content_bg" class="nexa_color_field" placeholder="#F8FAFC"/>
+                                    <field name="token_card_bg" class="nexa_color_field" placeholder="#FFFFFF"/>
+                                    <field name="token_border" class="nexa_color_field" placeholder="#D9E1EC"/>
+                                </group>
+                                <group>
+                                    <field name="token_text" class="nexa_color_field" placeholder="#F9FAFB"/>
+                                    <field name="token_text_muted" class="nexa_color_field" placeholder="#CBD5E1"/>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Semantic Colors">
+                            <group>
+                                <group>
+                                    <field name="token_success" class="nexa_color_field" placeholder="#16A34A"/>
+                                    <field name="token_warning" class="nexa_color_field" placeholder="#D97706"/>
+                                </group>
+                                <group>
+                                    <field name="token_danger" class="nexa_color_field" placeholder="#DC2626"/>
+                                    <field name="token_info" class="nexa_color_field" placeholder="#2563EB"/>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Layout Tokens">
+                            <group>
+                                <group>
+                                    <field name="radius_sm"/>
+                                    <field name="radius_md"/>
+                                    <field name="radius_lg"/>
+                                </group>
+                                <group>
+                                    <field name="shadow_sm"/>
+                                    <field name="shadow_md"/>
+                                    <field name="shadow_lg"/>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Quality">
+                            <group>
+                                <group>
+                                    <field name="contrast_navbar" readonly="1"/>
+                                    <field name="contrast_surface" readonly="1"/>
+                                </group>
+                                <group>
+                                    <field name="contrast_status" readonly="1"/>
+                                    <field name="quality_recommendation" readonly="1"/>
+                                </group>
+                            </group>
+                        </page>
+
+                        <page string="Versioning">
+                            <group>
+                                <group>
+                                    <field name="version_major"/>
+                                    <field name="version_minor"/>
+                                    <field name="version_patch"/>
+                                </group>
+                                <group>
+                                    <field name="export_count" readonly="1"/>
+                                    <field name="exported_at" readonly="1"/>
+                                </group>
+                            </group>
+                            <field name="release_notes" nolabel="1" placeholder="Release notes for this theme version"/>
+                        </page>
+
+                        <page string="Advanced">
+                            <field name="custom_css" nolabel="1" placeholder="/* Optional custom CSS */"/>
+                            <separator string="Notes"/>
+                            <field name="notes" nolabel="1" placeholder="Internal notes"/>
+                        </page>
+
+                        <page string="Assigned Companies">
+                            <field name="company_ids" readonly="1">
+                                <tree>
+                                    <field name="name"/>
+                                </tree>
+                            </field>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_nexa_ui_theme" model="ir.actions.act_window">
+        <field name="name">UI Themes</field>
+        <field name="res_model">nexa.ui.theme</field>
+        <field name="view_mode">kanban,tree,form</field>
+        <field name="search_view_id" ref="view_nexa_ui_theme_search"/>
+    </record>
+</odoo>

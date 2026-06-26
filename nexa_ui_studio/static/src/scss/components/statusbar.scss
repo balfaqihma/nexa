@@ -1,0 +1,49 @@
+/* Statusbar */
+
+.nexa-ui-enabled {
+    .o_field_statusbar,
+    .o_statusbar_status {
+        background: transparent !important;
+        border: 0 !important;
+        box-shadow: none !important;
+    }
+
+    .o_field_statusbar .o_arrow_button,
+    .o_statusbar_status .o_arrow_button {
+        background: #eef2f7 !important;
+        color: #64748b !important;
+        border-color: #dbe3ee !important;
+        box-shadow: none !important;
+    }
+
+    .o_field_statusbar .o_arrow_button:hover,
+    .o_statusbar_status .o_arrow_button:hover {
+        background: color-mix(in srgb, var(--nexa-primary) 8%, white) !important;
+        color: var(--nexa-primary) !important;
+        border-color: color-mix(in srgb, var(--nexa-primary) 22%, white) !important;
+    }
+
+    .o_field_statusbar .o_arrow_button.o_arrow_button_current,
+    .o_statusbar_status .o_arrow_button.o_arrow_button_current,
+    .o_field_statusbar .o_arrow_button.btn-primary,
+    .o_statusbar_status .o_arrow_button.btn-primary {
+        background: var(--nexa-primary) !important;
+        color: #ffffff !important;
+        border-color: var(--nexa-primary) !important;
+    }
+
+    .o_field_statusbar .o_arrow_button.o_arrow_button_current:after,
+    .o_statusbar_status .o_arrow_button.o_arrow_button_current:after {
+        border-left-color: var(--nexa-primary) !important;
+    }
+
+    .o_field_statusbar .o_arrow_button:before,
+    .o_statusbar_status .o_arrow_button:before {
+        border-left-color: #eef2f7 !important;
+    }
+
+    .o_field_statusbar .o_arrow_button:hover:after,
+    .o_statusbar_status .o_arrow_button:hover:after {
+        border-left-color: color-mix(in srgb, var(--nexa-primary) 8%, white) !important;
+    }
+}

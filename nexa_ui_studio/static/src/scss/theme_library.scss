@@ -1,0 +1,53 @@
+.nexa-ui-enabled {
+    .o_kanban_record {
+        border-radius: var(--nexa-radius-lg) !important;
+        overflow: hidden;
+    }
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_chip {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 600;
+    border: 1px solid #dbe3ee;
+    background: #ffffff;
+    color: #334155;
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_chip.is-global {
+    background: rgba(59, 130, 246, 0.10);
+    color: #2563eb;
+    border-color: rgba(37, 99, 235, 0.18);
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_chip.is-current {
+    background: rgba(22, 163, 74, 0.10);
+    color: #15803d;
+    border-color: rgba(21, 128, 61, 0.18);
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_palette {
+    display: flex;
+    gap: 6px;
+    align-items: center;
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_swatch {
+    width: 18px;
+    height: 18px;
+    border-radius: 4px;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_actions {
+    display: flex;
+    gap: 8px;
+    flex-wrap: wrap;
+}
+
+.o_kanban_view .o_kanban_record .nexa_theme_actions .btn {
+    border-radius: 10px !important;
+}

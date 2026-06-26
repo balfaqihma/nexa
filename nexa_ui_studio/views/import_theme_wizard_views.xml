@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_nexa_ui_theme_import_wizard_form" model="ir.ui.view">
+        <field name="name">nexa.ui.theme.import.wizard.form</field>
+        <field name="model">nexa.ui.theme.import.wizard</field>
+        <field name="arch" type="xml">
+            <form string="Import Theme">
+                <sheet>
+                    <group>
+                        <field name="apply_to_current_company"/>
+                    </group>
+                    <group>
+                        <field name="json_text" nolabel="1" placeholder='Paste exported theme JSON here'/>
+                    </group>
+                </sheet>
+                <footer>
+                    <button name="action_import_theme" string="Import" type="object" class="btn btn-primary"/>
+                    <button string="Cancel" special="cancel" class="btn btn-secondary"/>
+                </footer>
+            </form>
+        </field>
+    </record>
+
+    <record id="action_nexa_ui_theme_import_wizard" model="ir.actions.act_window">
+        <field name="name">Import Theme</field>
+        <field name="res_model">nexa.ui.theme.import.wizard</field>
+        <field name="view_mode">form</field>
+        <field name="target">new</field>
+    </record>
+</odoo>

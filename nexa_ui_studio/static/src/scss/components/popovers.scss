@@ -1,0 +1,39 @@
+/* Popovers / generic light overlays */
+
+.nexa-ui-enabled {
+    .popover,
+    .o_popover {
+        background: #ffffff !important;
+        border: 1px solid var(--nexa-border) !important;
+        box-shadow: var(--nexa-shadow-md) !important;
+    }
+
+    .popover *,
+    .o_popover * {
+        color: #334155 !important;
+        opacity: 1 !important;
+    }
+
+    .popover .text-muted,
+    .o_popover .text-muted {
+        color: #64748b !important;
+        opacity: 1 !important;
+    }
+
+    .popover .btn-link,
+    .o_popover .btn-link,
+    .popover a,
+    .o_popover a {
+        color: var(--nexa-primary) !important;
+    }
+
+    .popover svg,
+    .o_popover svg,
+    .popover .fa,
+    .o_popover .fa,
+    .popover .oi,
+    .o_popover .oi {
+        color: var(--nexa-primary) !important;
+        fill: currentColor !important;
+    }
+}

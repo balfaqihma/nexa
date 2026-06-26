@@ -1,0 +1,80 @@
+/* Forms / inputs / many2one / checkbox / radio */
+
+.nexa-ui-enabled {
+    .o_web_client,
+    .o_action_manager,
+    .o_content,
+    .o_form_view,
+    .o_list_view,
+    .o_kanban_view,
+    .o_calendar_view,
+    .o_graph_view,
+    .o_pivot_view,
+    .o_cohort_view {
+        background: var(--nexa-content-bg) !important;
+    }
+
+    .o_form_sheet {
+        background: var(--nexa-card-bg) !important;
+        border: 1px solid var(--nexa-border) !important;
+        border-radius: var(--nexa-radius-lg) !important;
+        box-shadow: var(--nexa-shadow-md) !important;
+    }
+
+    .o_form_sheet_bg {
+        background: transparent !important;
+    }
+
+    .o_input,
+    .form-control,
+    .o-autocomplete--input,
+    select,
+    textarea {
+        border-radius: var(--nexa-radius-sm) !important;
+        border-color: var(--nexa-border) !important;
+    }
+
+    .o_input:focus,
+    .form-control:focus,
+    .o-autocomplete--input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: var(--nexa-primary) !important;
+        box-shadow: 0 0 0 0.15rem color-mix(in srgb, var(--nexa-primary) 16%, transparent) !important;
+    }
+
+    .o_field_many2one,
+    .o_field_widget.o_field_many2one,
+    .o_field_many2one a,
+    .o_field_widget.o_field_many2one a,
+    .o_form_view .o_readonly_modifier .o_field_many2one,
+    .o_form_view .o_readonly_modifier .o_field_many2one a {
+        color: var(--nexa-primary) !important;
+    }
+
+    .o_field_many2one a:hover,
+    .o_field_widget.o_field_many2one a:hover,
+    .o_form_view .o_readonly_modifier .o_field_many2one a:hover {
+        color: var(--nexa-button-hover) !important;
+        text-decoration: underline !important;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"],
+    .form-check-input[type="checkbox"],
+    .form-check-input[type="radio"] {
+        accent-color: var(--nexa-primary);
+    }
+
+    .form-check-input:checked {
+        background-color: var(--nexa-primary) !important;
+        border-color: var(--nexa-primary) !important;
+    }
+
+    .form-check-input:focus,
+    input[type="checkbox"]:focus,
+    input[type="radio"]:focus {
+        border-color: var(--nexa-primary) !important;
+        box-shadow: 0 0 0 0.15rem color-mix(in srgb, var(--nexa-primary) 18%, transparent) !important;
+    }
+}

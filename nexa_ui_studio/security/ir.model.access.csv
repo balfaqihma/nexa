@@ -1,0 +1,4 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_nexa_ui_theme_user,nexa.ui.theme user,model_nexa_ui_theme,base.group_user,1,0,0,0
+access_nexa_ui_theme_system,nexa.ui.theme system,model_nexa_ui_theme,base.group_system,1,1,1,1
+access_nexa_ui_theme_import_wizard_system,nexa.ui.theme.import.wizard system,model_nexa_ui_theme_import_wizard,base.group_system,1,1,1,1

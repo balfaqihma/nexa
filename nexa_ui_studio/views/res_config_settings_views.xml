@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <record id="view_res_config_settings_nexa_ui_studio" model="ir.ui.view">
+        <field name="name">res.config.settings.view.form.nexa.ui.studio</field>
+        <field name="model">res.config.settings</field>
+        <field name="inherit_id" ref="base.res_config_settings_view_form"/>
+        <field name="priority" eval="95"/>
+        <field name="arch" type="xml">
+            <xpath expr="//form" position="inside">
+                <app string="Nexa UI Studio" name="nexa_ui_studio_app">
+                    <block title="General Settings">
+                        <setting string="Enable Nexa UI Studio"
+                                 help="Globally enable or disable the UI theming engine.">
+                            <field name="nexa_ui_studio_enabled"/>
+                        </setting>
+
+                        <setting string="Global Default Theme"
+                                 help="Fallback theme used when no company-specific theme is selected.">
+                            <field name="nexa_default_theme_id"/>
+                        </setting>
+
+                        <setting string="Allow Company Theme Override"
+                                 help="Allow each company to use its own assigned theme instead of the global default.">
+                            <field name="nexa_allow_company_override"/>
+                        </setting>
+                    </block>
+                </app>
+            </xpath>
+        </field>
+    </record>
+</odoo>

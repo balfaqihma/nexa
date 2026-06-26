@@ -1,0 +1,44 @@
+/* Smart buttons */
+
+.nexa-ui-enabled {
+    .oe_stat_button,
+    .o_stat_button,
+    .o_form_view .oe_button_box .oe_stat_button,
+    .o_form_view .oe_button_box .o_stat_button {
+        background: #ffffff !important;
+        border: 1px solid var(--nexa-border) !important;
+        color: #334155 !important;
+        box-shadow: none !important;
+        border-radius: var(--nexa-radius-md) !important;
+    }
+
+    .oe_stat_button *,
+    .o_stat_button *,
+    .o_form_view .oe_button_box .oe_stat_button *,
+    .o_form_view .oe_button_box .o_stat_button * {
+        color: inherit !important;
+    }
+
+    .oe_stat_button:hover,
+    .o_stat_button:hover,
+    .o_form_view .oe_button_box .oe_stat_button:hover,
+    .o_form_view .oe_button_box .o_stat_button:hover {
+        background: color-mix(in srgb, var(--nexa-primary) 6%, white) !important;
+        border-color: var(--nexa-primary) !important;
+        color: var(--nexa-primary) !important;
+    }
+
+    .oe_stat_button:hover *,
+    .o_stat_button:hover *,
+    .o_form_view .oe_button_box .oe_stat_button:hover *,
+    .o_form_view .oe_button_box .o_stat_button:hover * {
+        color: var(--nexa-primary) !important;
+    }
+
+    .oe_stat_button .o_stat_value,
+    .o_stat_button .o_stat_value,
+    .oe_stat_button .o_stat_text,
+    .o_stat_button .o_stat_text {
+        color: inherit !important;
+    }
+}

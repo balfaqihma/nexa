@@ -1,0 +1,111 @@
+.nexa-ui-enabled {
+    /* منيوهات الـ navbar فقط */
+    .o_main_navbar .dropdown-menu,
+    .o_main_navbar .o-dropdown--menu,
+    .o_menu_sections .dropdown-menu,
+    .o_menu_sections .o-dropdown--menu {
+        background: var(--nexa-sidebar-bg) !important;
+        border: 1px solid rgba(255, 255, 255, 0.10) !important;
+        border-radius: var(--nexa-radius-md) !important;
+        box-shadow: var(--nexa-shadow-md) !important;
+    }
+
+    .o_main_navbar .dropdown-menu *,
+    .o_main_navbar .o-dropdown--menu *,
+    .o_menu_sections .dropdown-menu *,
+    .o_menu_sections .o-dropdown--menu * {
+        color: var(--nexa-text) !important;
+    }
+
+    .o_main_navbar .dropdown-item,
+    .o_main_navbar .o-dropdown--menu .dropdown-item,
+    .o_menu_sections .dropdown-item,
+    .o_menu_sections .o-dropdown--menu .dropdown-item {
+        background: transparent !important;
+        color: var(--nexa-text) !important;
+    }
+
+    .o_main_navbar .dropdown-item:hover,
+    .o_main_navbar .dropdown-item:focus,
+    .o_main_navbar .o-dropdown--menu .dropdown-item:hover,
+    .o_menu_sections .dropdown-item:hover,
+    .o_menu_sections .dropdown-item:focus {
+        background: var(--nexa-sidebar-hover-bg) !important;
+        color: #ffffff !important;
+    }
+
+    .o_main_navbar .dropdown-item.active,
+    .o_main_navbar .dropdown-item:active,
+    .o_menu_sections .dropdown-item.active,
+    .o_menu_sections .dropdown-item:active {
+        background: var(--nexa-primary) !important;
+        color: #ffffff !important;
+    }
+
+    :not(.dropstart) > .dropdown-item.active:not(.dropdown-item_active_noarrow):before,
+    :not(.dropstart) > .dropdown-item.selected:not(.dropdown-item_active_noarrow):before,
+    .o-dropdown--menu .dropdown-item.active:not(.dropdown-item_active_noarrow):before,
+    .o-dropdown--menu .dropdown-item.selected:not(.dropdown-item_active_noarrow):before {
+        color: var(--nexa-primary) !important;
+    }
+
+    /* =========================================================
+       FIX: custom group select inside dropdown menus
+       ========================================================= */
+
+    .o-dropdown--menu .o_add_custom_group_menu,
+    .dropdown-menu .o_add_custom_group_menu,
+    .o-dropdown--menu select.o_menu_item.dropdown-item,
+    .dropdown-menu select.o_menu_item.dropdown-item {
+        background: #ffffff !important;
+        color: #334155 !important;
+        border: 1px solid var(--nexa-border) !important;
+        border-radius: var(--nexa-radius-sm) !important;
+        box-shadow: none !important;
+        appearance: auto !important;
+    }
+
+    .o-dropdown--menu .o_add_custom_group_menu:hover,
+    .dropdown-menu .o_add_custom_group_menu:hover,
+    .o-dropdown--menu select.o_menu_item.dropdown-item:hover,
+    .dropdown-menu select.o_menu_item.dropdown-item:hover {
+        background: #ffffff !important;
+        color: #334155 !important;
+    }
+
+    .o-dropdown--menu .o_add_custom_group_menu:focus,
+    .dropdown-menu .o_add_custom_group_menu:focus,
+    .o-dropdown--menu select.o_menu_item.dropdown-item:focus,
+    .dropdown-menu select.o_menu_item.dropdown-item:focus {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        border-color: var(--nexa-primary) !important;
+        box-shadow: 0 0 0 0.15rem color-mix(in srgb, var(--nexa-primary) 12%, transparent) !important;
+        outline: none !important;
+    }
+
+    .o-dropdown--menu .o_add_custom_group_menu option,
+    .dropdown-menu .o_add_custom_group_menu option,
+    .o-dropdown--menu select.o_menu_item.dropdown-item option,
+    .dropdown-menu select.o_menu_item.dropdown-item option {
+        background: #ffffff !important;
+        color: #334155 !important;
+    }
+
+    .o-dropdown--menu .o_add_custom_group_menu option:checked,
+    .dropdown-menu .o_add_custom_group_menu option:checked,
+    .o-dropdown--menu select.o_menu_item.dropdown-item option:checked,
+    .dropdown-menu select.o_menu_item.dropdown-item option:checked {
+        background: color-mix(in srgb, var(--nexa-primary) 12%, white) !important;
+        color: #0f172a !important;
+    }
+
+    .o-dropdown--menu .o_add_custom_group_menu optgroup,
+    .dropdown-menu .o_add_custom_group_menu optgroup,
+    .o-dropdown--menu select.o_menu_item.dropdown-item optgroup,
+    .dropdown-menu select.o_menu_item.dropdown-item optgroup {
+        background: #ffffff !important;
+        color: #0f172a !important;
+        font-weight: 600 !important;
+    }
+}

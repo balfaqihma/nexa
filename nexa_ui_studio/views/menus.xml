@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <menuitem id="menu_nexa_ui_studio_root"
+              name="Nexa UI Studio"
+              sequence="90"
+              groups="base.group_system"/>
+
+    <menuitem id="menu_nexa_ui_themes"
+              name="Themes"
+              parent="menu_nexa_ui_studio_root"
+              action="action_nexa_ui_theme"
+              sequence="10"
+              groups="base.group_system"/>
+
+    <menuitem id="menu_nexa_ui_theme_import"
+              name="Import Theme"
+              parent="menu_nexa_ui_studio_root"
+              action="action_nexa_ui_theme_import_wizard"
+              sequence="20"
+              groups="base.group_system"/>
+</odoo>

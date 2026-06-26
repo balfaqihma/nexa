@@ -1,0 +1,48 @@
+.nexa-ui-enabled {
+    .btn-primary,
+    .btn-fill-primary,
+    .btn.btn-primary,
+    .btn-odoo,
+    .o_form_button_create,
+    .o_list_button_add {
+        background: var(--nexa-primary) !important;
+        border-color: var(--nexa-primary) !important;
+        color: #ffffff !important;
+        border-radius: var(--nexa-radius-md) !important;
+        box-shadow: none !important;
+    }
+
+    .btn-primary:hover,
+    .btn-fill-primary:hover,
+    .btn.btn-primary:hover,
+    .btn-odoo:hover,
+    .o_form_button_create:hover,
+    .o_list_button_add:hover,
+    .btn-primary:focus,
+    .btn-fill-primary:focus,
+    .btn.btn-primary:focus,
+    .btn-odoo:focus,
+    .o_form_button_create:focus,
+    .o_list_button_add:focus {
+        background: var(--nexa-button-hover) !important;
+        border-color: var(--nexa-button-hover) !important;
+        color: #ffffff !important;
+    }
+
+    .btn-secondary,
+    .btn-light,
+    .btn-outline-secondary {
+        background: #ffffff !important;
+        border-color: var(--nexa-border) !important;
+        color: var(--nexa-primary) !important;
+        border-radius: var(--nexa-radius-md) !important;
+    }
+
+    .btn-secondary:hover,
+    .btn-light:hover,
+    .btn-outline-secondary:hover {
+        background: rgba(0, 0, 0, 0.03) !important;
+        border-color: var(--nexa-primary) !important;
+        color: var(--nexa-primary) !important;
+    }
+}

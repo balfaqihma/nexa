@@ -1,0 +1,46 @@
+.nexa-ui-enabled {
+    .o_main_navbar {
+        background: var(--nexa-navbar-bg) !important;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+        box-shadow: var(--nexa-shadow-sm) !important;
+    }
+
+    .o_main_navbar .o_menu_brand,
+    .o_main_navbar .o_nav_entry,
+    .o_main_navbar .o_menu_sections > li > a,
+    .o_main_navbar .o_menu_sections .dropdown-toggle,
+    .o_main_navbar .o_menu_systray > *,
+    .o_main_navbar .o_menu_systray a,
+    .o_main_navbar .o_menu_systray button,
+    .o_main_navbar .fa,
+    .o_main_navbar .oi {
+        color: var(--nexa-text) !important;
+    }
+
+    .o_main_navbar .o_menu_sections,
+    .o_navbar_apps_menu {
+        background: var(--nexa-navbar-bg) !important;
+    }
+
+    .o_main_navbar .o_menu_sections .dropdown-toggle,
+    .o_main_navbar .o_nav_entry,
+    .o_main_navbar .o_menu_brand {
+        background: transparent !important;
+    }
+
+    .o_main_navbar .o_menu_sections .dropdown-toggle:hover,
+    .o_main_navbar .o_nav_entry:hover,
+    .o_main_navbar .o_menu_brand:hover,
+    .o_main_navbar .o_menu_systray > *:hover {
+        background: rgba(255, 255, 255, 0.08) !important;
+        color: #ffffff !important;
+        border-radius: var(--nexa-radius-sm) !important;
+    }
+
+    .o_main_navbar .o_menu_sections .show > .dropdown-toggle,
+    .o_main_navbar .o_menu_sections .dropdown-toggle.show {
+        background: rgba(255, 255, 255, 0.12) !important;
+        color: #ffffff !important;
+        border-radius: var(--nexa-radius-sm) !important;
+    }
+}
